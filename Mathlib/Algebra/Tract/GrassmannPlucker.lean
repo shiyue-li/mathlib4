@@ -131,6 +131,14 @@ instance : SMul G (t.GrassmannPlucker E r) where
 theorem smul_apply (g : G) (φ : t.GrassmannPlucker E r) (x : Fin r → E) :
     (g • φ) x = g * φ x := rfl
 
+/-- A Grassmann–Plücker function vanishes on non-injective tuples, so it is nonzero only on
+injective ones. -/
+theorem injective_of_ne_zero (φ : t.GrassmannPlucker E r) {x : Fin r → E} (hx : φ x ≠ 0) :
+    Function.Injective x := by
+  intro i j hij
+  by_contra hne
+  exact hx (φ.eq_zero_of_eq x hne hij)
+
 instance : MulAction G (t.GrassmannPlucker E r) where
   one_smul φ := by ext; simp
   mul_smul g h φ := by ext; simp [mul_assoc]

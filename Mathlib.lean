@@ -1410,6 +1410,7 @@ public import Mathlib.Algebra.TotalMonoidAlgebra.Defs
 public import Mathlib.Algebra.Tract.Basic
 public import Mathlib.Algebra.Tract.GrassmannPlucker
 public import Mathlib.Algebra.Tract.Krasner
+public import Mathlib.Algebra.Tract.KrasnerMatroid
 public import Mathlib.Algebra.Tract.Sign
 public import Mathlib.Algebra.Tract.Tropical
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
