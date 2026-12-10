@@ -1408,6 +1408,7 @@ public import Mathlib.Algebra.Torsor.Basic
 public import Mathlib.Algebra.Torsor.Defs
 public import Mathlib.Algebra.TotalMonoidAlgebra.Defs
 public import Mathlib.Algebra.Tract.Basic
+public import Mathlib.Algebra.Tract.GrassmannPlucker
 public import Mathlib.Algebra.Tract.Krasner
 public import Mathlib.Algebra.Tract.Sign
 public import Mathlib.Algebra.Tract.Tropical
